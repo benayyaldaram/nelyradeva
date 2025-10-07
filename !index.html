@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Нели Радева — Дизайн на стил и преживяване</title>
+<meta name="description" content="Официални облекла, капсулен гардероб и дизайн на събития от Нели Радева — Русе."/>
+<style>
+  :root { --bg:#faf9f8; --text:#1f2937; --muted:#6b7280; --card:#ffffff; --border:#e5e7eb; --accent:#7a0e2e; --accent-2:#d4af37; }
+  * { box-sizing:border-box }
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'DejaVu Sans', 'Noto Sans', 'Liberation Sans', sans-serif; color:var(--text); background:var(--bg); }
+  a { color:var(--text); text-decoration:none }
+  .container { max-width:1100px; margin:0 auto; padding:0 20px }
+  header { position:sticky; top:0; background:rgba(255,255,255,.9); backdrop-filter: blur(8px); border-bottom:1px solid var(--border); z-index:10 }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; padding:14px 0 }
+  nav a { margin:0 10px; font-size:14px; color:var(--muted) }
+  nav a:hover { color:var(--text) }
+  .btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 16px; border-radius:12px; font-weight:600 }
+  .btn-primary { background:var(--text); color:#fff }
+  .btn-primary:hover { background:#111827 }
+  .btn-outline { border:1px solid var(--border); background:#fff }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:32px; padding:56px 0 }
+  .hero h1 { font-size:42px; line-height:1.1; margin:0 }
+  .hero p { color:var(--muted); font-size:18px; margin-top:14px }
+  .badge-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; color:var(--muted); font-size:14px }
+  .hero-img { width:100%; border:2px dashed #ddd; border-radius:20px; overflow:hidden; background:#fff; display:flex; align-items:center; justify-content:center; color:#9ca3af; }
+  .section { padding:56px 0 }
+  h2.section-title { font-size:30px; margin:0 0 14px }
+  p.section-lead { color:var(--muted); margin:0 0 24px }
+  .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:18px; box-shadow:0 4px 14px rgba(0,0,0,.04) }
+  .price { font-size:26px; font-weight:700; color:var(--text); margin-top:6px }
+  ul.perks { margin:12px 0 0 18px; color:var(--muted) }
+  .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:10px }
+  .g { aspect-ratio: 1 / 1; width:100%; border-radius:16px; overflow:hidden; background:#fff; border:2px dashed #e5e7eb; display:flex; align-items:center; justify-content:center; color:#9ca3af; font-size:14px; }
+  .contact-grid { display:grid; grid-template-columns:1fr 2fr; gap:20px }
+  .contact-box { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:18px }
+  footer { padding:28px 0; border-top:1px solid var(--border); color:var(--muted); font-size:14px }
+  .accent { color:var(--accent) }
+  @media (max-width: 900px) {
+    .hero { grid-template-columns:1fr }
+    .cards { grid-template-columns:1fr }
+    .gallery { grid-template-columns:repeat(2,1fr) }
+    .contact-grid { grid-template-columns:1fr }
+  }
+  /* Floating Messenger */
+  .floating-msg { position:fixed; right:18px; bottom:18px; z-index:9999; }
+  .floating-msg a { display:inline-flex; align-items:center; justify-content:center; width:56px; height:56px; border-radius:50%; background:#1877F2; color:#fff; text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,.2); font-weight:700; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="container wrap">
+      <a href="#home" class="logo" style="font-weight:700;">Нели Радева</a>
+      <nav>
+        <a href="#about">За мен</a>
+        <a href="#services">Услуги</a>
+        <a href="#pricing">Цени</a>
+        <a href="#work">Портфолио</a>
+        <a href="#contact">Контакт</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary">Запази консултация</a>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <section class="hero">
+      <div>
+        <h1>Дизайн на стил <span class="accent">и преживяване</span></h1>
+        <p>Създавам официални облекла и композирани визии, в които всяка жена се чувства специална в своята история. Дизайнът за мен е емоция, излъчване и преживяване.</p>
+        <div class="badge-row">
+          <span>⭐ Персонален подход</span>
+          <span>🎯 Комбинации, които работят</span>
+          <span>📍 Русе</span>
+        </div>
+        <div style="margin-top:18px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="#pricing">Виж цени</a>
+          <a class="btn btn-outline" href="#work">Портфолио</a>
+        </div>
+      </div>
+      <div class="hero-img">Тук ще сложим корична снимка</div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="section-title">За Нели</h2>
+      <p class="section-lead">Подхождам с внимание към детайла и съчетанията, които говорят тихо, но въздействат силно. Вдъхновява ме личната история зад всяка визия – тя води формите, текстурите и цветовете. Добрият дизайн е баланс между идея, усещане и израз – и винаги отговаря на личността, за която е създаден.</p>
+    </section>
+
+    <section id="services" class="section">
+      <h2 class="section-title">Услуги</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Лична стил-консултация</h3>
+          <p class="section-lead">Анализ на фигура, цветови тип и стил. Ръководство какво да носите и как да съчетавате.</p>
+        </div>
+        <div class="card">
+          <h3>Капсулен гардероб</h3>
+          <p class="section-lead">Създаване на малък гардероб с комбинации за работа, ежедневие и официални поводи.</p>
+        </div>
+        <div class="card">
+          <h3>Официална рокля по поръчка</h3>
+          <p class="section-lead">Дизайн и изработка на индивидуална официална дреха с проби и корекции.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2 class="section-title">Цени</h2>
+      <p class="section-lead">Ориентировъчни пакети. Финална оферта след безплатен кратък разговор.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Лична стил-консултация (90 мин)</h3>
+          <div class="price">от 120 лв.</div>
+          <ul class="perks">
+            <li>Анализ на фигура и цветови тип</li>
+            <li>Списък с must-have елементи</li>
+            <li>2 седмици последваща подкрепа по чат</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Капсулен гардероб (до 12 елемента)</h3>
+          <div class="price">от 390 лв.</div>
+          <ul class="perks">
+            <li>Подбор + 15–20 готови комбинации</li>
+            <li>Шопинг лист с локации в Русе</li>
+            <li>Гайд за сезонни обновявания</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Официална визия по поръчка</h3>
+          <div class="price">по оферта</div>
+          <ul class="perks">
+            <li>Идеен проект + материали</li>
+            <li>Проби и корекции</li>
+            <li>Финален стайлинг за събитие</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <h2 class="section-title">Портфолио</h2>
+      <p class="section-lead">Селекция от реализирани визии и детайли. Повече кадри при запитване.</p>
+      <div class="gallery">
+        <div class="g">Снимка 1</div>
+        <div class="g">Снимка 2</div>
+        <div class="g">Снимка 3</div>
+        <div class="g">Снимка 4</div>
+        <div class="g">Снимка 5</div>
+        <div class="g">Снимка 6</div>
+        <div class="g">Снимка 7</div>
+        <div class="g">Снимка 8</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title">Контакт</h2>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <div style="color:var(--muted); font-size:14px;">Имейл</div>
+          <div style="font-weight:700; margin-top:4px;"><a href="mailto:ravedaltd@gmail.com">ravedaltd@gmail.com</a></div>
+          <div style="margin-top:14px; color:var(--muted); font-size:14px;">Телефон</div>
+          <div style="font-weight:700; margin-top:4px;"><a href="tel:+359888701962">+359 888 701 962</a></div>
+          <div style="margin-top:14px; color:var(--muted); font-size:14px;">Facebook</div>
+          <div style="font-weight:700; margin-top:4px;"><a href="https://www.facebook.com/nely.radeva.94" target="_blank" rel="noopener">facebook.com/nely.radeva.94</a></div>
+        </div>
+        <div class="contact-box">
+          <form onsubmit="event.preventDefault(); window.location.href='mailto:ravedaltd@gmail.com?subject='+encodeURIComponent('Запитване към Нели Радева')+'&body='+encodeURIComponent(document.getElementById('msg').value)">
+            <label for="msg" style="display:block; font-weight:600; margin-bottom:8px;">Пратете бързо запитване</label>
+            <textarea id="msg" rows="6" style="width:100%; padding:12px; border:1px solid var(--border); border-radius:12px; font-size:14px;" placeholder="Кратко опишете от какво имате нужда..."></textarea>
+            <button class="btn btn-primary" type="submit" style="margin-top:10px;">Изпрати по имейл</button>
+
+            <div style="margin-top:12px; display:flex; gap:8px; align-items:center;">
+              <a class="btn btn-primary" href="https://m.me/nely.radeva.94" target="_blank" style="background:#1877F2; border-radius:12px; padding:10px 14px; color:#fff; text-decoration:none;">Пиши в Messenger</a>
+              <a class="btn btn-outline" href="mailto:ravedaltd@gmail.com" style="padding:10px 14px; border-radius:12px;">Пиши имейл</a>
+            </div>
+
+            <div style="color:var(--muted); font-size:12px; margin-top:8px;">С изпращането приемате Общите условия и Политиката за поверителност.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+      <div>© 2025 Нели Радева. Всички права запазени.</div>
+      <div style="display:flex; gap:12px;">
+        <a href="https://www.facebook.com/nely.radeva.94" target="_blank">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Messenger button -->
+  <div class="floating-msg">
+    <a href="https://m.me/nely.radeva.94" target="_blank" title="Пиши в Messenger">✉️</a>
+  </div>
+</body>
+</html>
